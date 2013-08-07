@@ -183,39 +183,40 @@ def test(world, restore=False, agent_name="test", show=True):
 
 3. Restore the agent to a previously saved agent, if desired.
 ```
-if restore:
-agent = agent.restore()
+    if restore:
+        agent = agent.restore()
 ```
 
 4. Modify the agent’s parameters according to the requirements of this particular
 world. Initialize actions such that the first set of commands to the world
 is always zeros.
 ```
-world.set_agent_parameters(agent)
-actions = np.zeros((world.num_actions,1))
+    world.set_agent_parameters(agent)
+    actions = np.zeros((world.num_actions,1))
 ```
 
 5. Begin the execution loop. Couple the output of the world into the input of
 the agent and vice versa.
 ```
-while(world.is_alive()):
-sensors, primitives, reward = world.step(actions)
-actions = agent.step(sensors, primitives, reward)
+    while(world.is_alive()):
+    sensors, primitives, reward = world.step(actions)
+    actions = agent.step(sensors, primitives, reward)
 ```
 
 6. If the necessary methods exist, and if they dictate, display the feature set to
 the user.
 ```
-try:
-    if world.is_time_to_display():
-        world.vizualize_feature_set(
-                viz_utils.reduce_feature_set(
-                agent.perceiver,
-                agent.num_primitives,
-                agent.num_actions))
-        viz_utils.force_redraw()
-    except AttributeError:
-        pass
+    try:
+        if world.is_time_to_display():
+            world.vizualize_feature_set(
+                    viz_utils.reduce_feature_set(
+                    agent.perceiver,
+                    agent.num_primitives,
+                    agent.num_actions))
+            viz_utils.force_redraw()
+        except AttributeError:
+            pass
+```
 
 7. After the world has completed its lifetime, give a final report of the agent’s
 performance and return the performance score.
