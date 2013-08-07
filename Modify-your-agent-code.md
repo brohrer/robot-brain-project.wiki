@@ -13,18 +13,18 @@ class ties them together.
 
 Figure 1: A high-level block diagram of how BECCA is put together.
 
-### Agent
+### `agent`
 
 * Performs executive functions, such as saving and reporting.
 * Calls Perceiver.step() and Actor.step() at each time step.
 
-### Perceiver
+### `perceiver`
  
 * Forms inputs into features.
 * Determines which features are active at each time step.
 * Feeds those features back as additional inputs.
 
-### Actor
+### `actor`
 
 * Contains and maintains a library of transitions, each consisting of four
 states: a context, a cause, an effect, and an effect_uncertainty.
@@ -34,7 +34,7 @@ time are represented as a numpy array.
 * Based on the Agent’s current state and history, chooses an action likely to
 bring reward.
 
-### Utility modules: utils and viz_utils
+### `tools`
 
 * Performs general math chores. May be used by multiple classes.
 * Visualizes the internal states of classes for the user.
@@ -65,8 +65,6 @@ important identifier.
 
 The worlds in this version of the benchmark are described briefly below.
 
-Figure 2: The one-dimensional grid world.
-
 ### `grid_1D.py`
 
 As the name implies, this is a one-dimensional grid world. There are nine discrete
@@ -77,6 +75,8 @@ state from the left gives the agent a reward of 100 and the far right state infl
 a punishment (negative reward of -100). Every step the agent takes also incurs a
 cost of 1. This world was designed to be simple, yet non-trivial, and has proven
 very useful in troubleshooting BECCA.
+
+Figure 2: The one-dimensional grid world.
 
 ### `grid_1D_ms.py`
 
@@ -110,6 +110,8 @@ world gives a punishment of -100. And, as with the one dimensional world, every
 step incurs a cost of 1. The agent’s position in the world is represented using an
 array of 25 primitives, one for each possible location.
 
+Figure 3: The two-dimensional grid world.
+
 ### `grid_2D_dc.py`
 
 The dc stands for 'decoupled' and refers to the fact that the column and row
@@ -117,8 +119,6 @@ position of the agent are represented separately, each in an array of 5 primitiv
 elements, giving this world a primitive array size of 10 rather than 25. This forces
 BECCA to consider multiple inputs simultaneously when making decisions, making
 it a slightly more difficult world than `grid_2D.py`.
-
-Figure 3: The two-dimensional grid world.
 
 ### `image_1D.py`
 
@@ -158,12 +158,12 @@ into a 5 × 5 grid (resulting in a center-surround sensor array of 25 elements).
 second difference is that the agent receives a reward of 50 if its gaze is centered
 horizontally and an additional reward of 50 if its gaze is centered vertically.
 
+Figure 5. The two-dimensional image world.
+
 ### `world_utils.py`
 
 There are some jobs that crop up repeatedly in multiple worlds. This module is a
 common toolbox where functionality can be shared. So far this is limited to image
 processing functions, including center-difference filtering and visualizing features
 in image data.
-
-Figure 5. The two-dimensional image world.
 
