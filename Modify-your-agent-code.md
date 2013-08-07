@@ -1,73 +1,55 @@
-Modify your agent code
-This section is to help you get started hacking your own version of the BECCA
+This tutorial is to help you get started hacking your own version of the BECCA
 agent. Don’t be afraid to jump in and start rewiring it.
-4.1 How is the agent code structured?
+
+## How is the agent code structured?
+
 This section will give just an overview of the structure so that you have some idea
 about where to start making changes. The overall structure of BECCA is shown in
-Figure 4.1. A thorough description is included in Appendices A and B.
+Figure 1. A thorough description is included here.
 The agent’s functionality is contained in three main classes, corresponding to
-the blocks in Figure 4.1. The feature extractor is instantiated in the perceiver
+the blocks in Figure 1. The feature extractor is instantiated in the perceiver
 class, the reinforcement learner is instantiated in the actor class, and the agent
 class ties them together.
-4.1.1 Agent
-• Performs executive functions, such as saving and reporting.
-19
-CHAPTER 4. MODIFY YOUR AGENT CODE 20
-BECCA agent
-world
-actuators
-preprocessing
-physical
-structure
-preprocessing
-sensors
-reward
-calculator
-environment
-reward
-embodiment
-feature
-map
-feature
-extractor
-sensors and primitives
-co-activity
-estimate
-reinforcement
-learner
-model
-action
-selection
-actions
-predictions
-feature activity
-Figure 4.1: A high-level block diagram of how BECCA is put together.
-• Calls Perceiver.step() and Actor.step() at each time step.
-4.1.2 Perceiver
-• Forms inputs into features.
-• Determines which features are active at each time step.
-• Feeds those features back as additional inputs.
-4.1.3 Actor
-• Contains and maintains a library of transitions, each consisting of four
+
+Figure 1: A high-level block diagram of how BECCA is put together.
+
+### Agent
+
+* Performs executive functions, such as saving and reporting.
+* Calls Perceiver.step() and Actor.step() at each time step.
+
+### Perceiver
+ 
+* Forms inputs into features.
+* Determines which features are active at each time step.
+* Feeds those features back as additional inputs.
+
+### Actor
+
+* Contains and maintains a library of transitions, each consisting of four
 states: a context, a cause, an effect, and an effect_uncertainty.
 transitions are conceptual only, and are not actually member variables.
 States include the activity of primitives, features, and actions at a point in
 time are represented as a numpy array.
-• Based on the Agent’s current state and history, chooses an action likely to
+* Based on the Agent’s current state and history, chooses an action likely to
 bring reward.
-CHAPTER 4. MODIFY YOUR AGENT CODE 21
-4.1.4 Utility modules: utils and viz_utils
-• Performs general math chores. May be used by multiple classes.
-• Visualizes the internal states of classes for the user.
-4.2 Is my agent better than the core agent?
+
+### Utility modules: utils and viz_utils
+
+* Performs general math chores. May be used by multiple classes.
+* Visualizes the internal states of classes for the user.
+
+## Is my agent better than the core agent?
+
 The most natural question to ask after changing the agent is whether the new
 version is better than the old one.1 The answer will of course depend on what you
-mean by “better". The choice of performance measure has a great deal of influence
+mean by "better". The choice of performance measure has a great deal of influence
 on the performance levels of individual agents. The only necessary characteristic
 of a performance measure is that it produce a numerical value when applied to an
 agent. If you have a specific performance measure in mind, code it up and use it.
-If not, consider benchmark.py.
-The worlds in benchmark.py are intended to be a testing battery that requires
+If not, consider `benchmark.py`.
+
+The worlds in `benchmark.py` are intended to be a testing battery that requires
 a broad learning capability to do well on. Admittedly, the battery members
 in this version of the benchmark are very basic. New worlds are added only when
 BECCA can perform well on all the old ones, each new world has brought to light
@@ -76,13 +58,13 @@ but a little slow. As BECCA matures, the worlds in the benchmarking battery will
 also grow in number and sophistication. Since the benchmark is likely to change
 with each release of BECCA, the version number of each benchmark will be an
 important identifier.
+
 The worlds in this version of the benchmark are described briefly below.
-CHAPTER 4. MODIFY YOUR AGENT CODE 22
-0 1 2 3 4 5 6 7 8
-. . . + x . . .
-8 0
-Figure 4.2: The one-dimensional grid world.
-4.2.1 grid_1D.py
+
+Figure 2: The one-dimensional grid world.
+
+### `grid_1D.py`
+
 As the name implies, this is a one-dimensional grid world. There are nine discrete
 states arrayed in a line, and the agent steps between them in increments of 1, 2,
 3, or 4 steps in either direction. Stepping right from the rightmost state lands the
@@ -91,7 +73,9 @@ state from the left gives the agent a reward of 100 and the far right state infl
 a punishment (negative reward of -100). Every step the agent takes also incurs a
 cost of 1. This world was designed to be simple, yet non-trivial, and has proven
 very useful in troubleshooting BECCA.
-4.2.2 grid_1D_ms.py
+
+### `grid_1D_ms.py`
+
 The ms stands for ‘multi-step’. This world is identical to the grid_1D.py
 world, except that the agent may only step in increments of one in either direction.
 Occasionally random perturbations place the agent in new positions and it
