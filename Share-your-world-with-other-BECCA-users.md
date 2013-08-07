@@ -14,13 +14,8 @@ It contains a tagged version of this code, plus all the incremental commits
 that are working toward the next version. The core contains the full agent, plus
 a battery of worlds for benchmarking, and a couple of utility modules. The plan
 is to keep the BECCA core small and trim with only the necessaries for getting a
-new user up and running.
-
-Contributed code and modifications will be available separately. The details
-for how this will happen are still taking shape as our community is still young and
-small, but for now contributed modules will be listed with brief descriptions on
-the www.openbecca.org site. This list will be as exhaustive as possible, until the
-volume of contributions forces us to find another way to do things.
+new user up and running. Contributed code and modifications will be available separately. Contributed modules will be listed with brief descriptions here and on
+the www.openbecca.org site.
 
 ## How do I tell them about it?
 
