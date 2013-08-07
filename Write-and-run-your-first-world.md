@@ -179,7 +179,7 @@ def test(world, restore=False, agent_name="test", show=True):
     agent = Agent(world.num_sensors, world.num_primitives,
                   world.num_actions, MAX_NUM_FEATURES,
                   agent_name=agent_name)
-'''
+```
 
 3. Restore the agent to a previously saved agent, if desired.
 ```
