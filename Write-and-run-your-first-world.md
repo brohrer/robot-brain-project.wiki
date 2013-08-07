@@ -17,12 +17,13 @@ execute on the world, which in turn provides observations and reward feedback.
 The architecture is modular. You can develop and run your own worlds without
 having to know very much about how the BECCA agent works. The only
 constraints BECCA imposes on worlds are:
-• A world must read in a fixed number of actions at each time step. This
+
+* A world must read in a fixed number of actions at each time step. This
 number is chosen by and defined in the world. All actions are equal to 0, 1,
 or something in between.
-• A world must provide a fixed number of sensory observations at each time
+* A world must provide a fixed number of sensory observations at each time
 step. This number is also chosen by and defined in the world.
-• A world must provide a scalar reward value at each time step.
+* A world must provide a scalar reward value at each time step.
 
 Strictly speaking, BECCA allows for two classes of observations, sensors and
 primitives. The main difference between the two is that the agent has to build
