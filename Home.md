@@ -1,5 +1,5 @@
 Welcome to the BECCA wiki.
 
-## Tutorials
+### Tutorials
 
 * [Get and run BECCA]()
