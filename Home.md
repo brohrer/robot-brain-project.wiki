@@ -18,5 +18,4 @@ Welcome to the BECCA wiki.
 
 * [Contributions](wiki/Contributions)
 * [Publications and hacks](wiki/Publications-and-hacks)
-* [BECCA extensions]()
-* [Citing BECCA and the wiki]()
+* [BECCA extensions](wiki/Extensions)
