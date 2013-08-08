@@ -20,10 +20,8 @@ task learning].
 (2012) For a [review of RL approaches](http://www.cs.unm.edu/~pdevineni/papers/Faust.pdf)
 that discusses BECCA.
 
-__SeH__ (2012) For driving a Critterdroid simulation in Java through a [TCP/IP socket](https://github.com/brohrer/becca_tcp_server) and for publishing videos
-of the results [here](http://www.youtube.com/watch?v=bth68VHvb-M), [here](http://www.youtube.com/watch?v=WBZYT8Sj3l4&feature=endscreen&NR=1), [here](http://www.youtube.com/watch?v=1fSYb_zn3-g), and [here](http://www.youtube.com/watch?v=tPpe6HZaO2c).
+__SeH__ (2012) For driving a Critterdroid simulation in Java through a [TCP/IP socket](https://github.com/brohrer/becca_tcp_server) and for publishing [a video of the results](http://www.youtube.com/watch?v=bth68VHvb-M).
 
-__Matt Chapman__ (2012) For integrating BECCA (0.3.11 under Octave, slightly modified) with a Lego NXT robot via ROS to run the 1D grid task. (2012) For presenting BECCA/ROS/Lego NXT integration work to the LA Robotics Club.
+__Matt Chapman__ (2012) For integrating BECCA (0.3.11 under Octave, slightly modified) with a [Lego NXT robot via ROS to run the 1D grid task](https://groups.google.com/forum/?fromgroups#!topic/becca_users/DsOFdgcTY7A). (2012) For presenting BECCA/ROS/Lego NXT integration work to the [LA Robotics Club](http://www.meetup.com/LARoboticsClub/photos/5985362/#).
 
-__Brandon Rohrer__ (2012) For publishing a series of conference papers and describing BECCA’s development and
-earlier use in a number of simulations and physical robot systems.
+__Brandon Rohrer__ (2012) For publishing a series of [conference papers](https://github.com/brohrer/publications) describing BECCA’s development and earlier use in a number of simulations and physical robot systems.
