@@ -7,7 +7,9 @@ of their most recent citation.
 
 For using BECCA to do something cool and possibly publishing it:
 
-__Dustin Franklin__ (2013) For integrating BECCA with ROS
+__Matt Peterson__ (2013) For using BECCA with the Robot Operating System (ROS) to run the Turtlebot simulation and the iRobot Create.
+
+__Dustin Franklin__ (2013) For integrating BECCA 0.4.6 with ROS. Also for contributing to running the Turtlebot and the iRobot Create.
 
 __Nick Malone__ (2012) For integrating BECCA 0.3.10 with a Barrett WAM arm, driving it to reach goal positions, and for publishing the results in papers at ICRA and IROS.
 
