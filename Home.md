@@ -16,7 +16,7 @@ Welcome to the BECCA wiki.
 
 ### Community
 
-* [Contributions]()
-* [Hacks]()
+* [Contributions](wiki/Contributions)
+* [Publications and hacks](wiki/Publications-and-hacks)
 * [BECCA extensions]()
 * [Citing BECCA and the wiki]()
