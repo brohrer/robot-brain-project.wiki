@@ -21,13 +21,14 @@ and based on the outcome, your code will be incorporated into the core repositor
 
 For any code destined for the repository, please follow these high level style goals
 (in rough order of priority):
-1. _Usability_–a new user can apply it to their project with a minimum of effort
+
+1. __Usability__–a new user can apply it to their project with a minimum of effort
 and pain
-2. _Readability_–a new developer can get oriented in the code with a minimum
+2. __Readability__–a new developer can get oriented in the code with a minimum
 of effort and pain
-3. _Brevity_–the number of packages, modules, methods, and lines of code are
+3. __Brevity__–the number of packages, modules, methods, and lines of code are
 minimized
-4. _Performance_–it works well and quickly
+4. __Performance__–it works well and quickly
 
 The implications of these priorities are that if performance can be increased by
 0.2% by importing another package or adding another module, it’s not worth it.
