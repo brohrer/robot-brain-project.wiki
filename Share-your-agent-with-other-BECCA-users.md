@@ -1,5 +1,5 @@
 So you’ve modified your agent, it’s really cool, and now you want to share it.
-Everything in the [wiki](wiki/Share-your-world-with-other-BECCA-users) about sharing your worlds applies to sharing agents too.
+Everything in the [wiki](Share-your-world-with-other-BECCA-users) about sharing your worlds applies to sharing agents too.
 Unlike other open source software projects, branching is not discouraged. The
 motivation behind BECCA is not to produce a slick tool that can be used as a
 black box. It is to make an architecture that gets used as often and as widely as
