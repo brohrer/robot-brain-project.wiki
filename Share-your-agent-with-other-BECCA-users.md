@@ -14,7 +14,7 @@ get a taste.
 
 If you have modifications, edits, or additions that you think may improve the
 core BECCA code, send a GitHub pull request to Matt Chapman, the curator of
-the core repository. An informal discussion will ensue in the BECCA_users group,
+the core repository. An informal discussion will ensue in the [BECCA_users group](https://groups.google.com/forum/?fromgroups#!forum/becca_users),
 and based on the outcome, your code will be incorporated into the core repository.
 
 ## How do I make my code look like the rest of the core?
