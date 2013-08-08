@@ -17,11 +17,11 @@ task learning].
 __Aleksandra Faust__ (2012) For searching for a target location in a simulated world using both visual and auditory data. 
 (2012) For contributing to a paper at IROS [N Malone, A Faust, B Rohrer, J Wood, and L Tapia. Efficient motion based
 task learning]. 
-(2012) For a !(review of RL approaches)[http://www.cs.unm.edu/~pdevineni/papers/Faust.pdf]
+(2012) For a [review of RL approaches](http://www.cs.unm.edu/~pdevineni/papers/Faust.pdf)
 that discusses BECCA.
 
-__SeH__ (2012) For driving a Critterdroid simulation in Java through a !(TCP/IP socket)[https://github.com/brohrer/becca_tcp_server] and for publishing videos
-of the results !(here)[http://www.youtube.com/watch?v=bth68VHvb-M], !(here)[http://www.youtube.com/watch?v=WBZYT8Sj3l4&feature=endscreen&NR=1], !(here)[http://www.youtube.com/watch?v=1fSYb_zn3-g], and !(here)[http://www.youtube.com/watch?v=tPpe6HZaO2c].
+__SeH__ (2012) For driving a Critterdroid simulation in Java through a [TCP/IP socket](https://github.com/brohrer/becca_tcp_server) and for publishing videos
+of the results [here](http://www.youtube.com/watch?v=bth68VHvb-M), [here](http://www.youtube.com/watch?v=WBZYT8Sj3l4&feature=endscreen&NR=1), [here](http://www.youtube.com/watch?v=1fSYb_zn3-g), and [here](http://www.youtube.com/watch?v=tPpe6HZaO2c).
 
 __Matt Chapman__ (2012) For integrating BECCA (0.3.11 under Octave, slightly modified) with a Lego NXT robot via ROS to run the 1D grid task. (2012) For presenting BECCA/ROS/Lego NXT integration work to the LA Robotics Club.
 
