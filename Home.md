@@ -8,14 +8,14 @@ Welcome to the BECCA wiki.
 * [Modify your agent code](wiki/Modify-your-agent-code)
 * [Share your agent with other BECCA users](wiki/Share-your-agent-with-other-BECCA-users)
 
-### Background
-
-* [How BECCA works](https://github.com/brohrer/becca/blob/master/doc/becca_0.4.5_users_guide.pdf)
-* [Biological inspiration](wiki/Biological-inspiration) 
-* [Development strategy and philosophy](wiki/Development-strategy-and-philosophy)
-
 ### Community
 
 * [Contributions](wiki/Contributions)
 * [Publications and hacks](wiki/Publications-and-hacks)
 * [BECCA extensions](wiki/Extensions)
+
+### Background
+
+* [How BECCA works](https://github.com/brohrer/becca/blob/master/doc/becca_0.4.5_users_guide.pdf)
+* [Biological inspiration](wiki/Biological-inspiration) 
+* [Development strategy and philosophy](wiki/Development-strategy-and-philosophy)
