@@ -7,6 +7,8 @@ of their most recent citation.
 
 For using BECCA to do something cool and possibly publishing it:
 
+__SeH__ (2014) For [porting BECCA to java](https://github.com/automenta/beccaj), and integrating it with a bunch of libraries to [speed it up and visualize its operation](https://www.youtube.com/watch?v=8CtWweLCvRU).
+
 __Matt Peterson__ (2013) For using BECCA with the Robot Operating System (ROS) to run the Turtlebot simulation and the iRobot Create.
 
 __Dustin Franklin__ (2013) For [integrating BECCA 0.4.6 with ROS](https://github.com/brohrer/becca_ros). Also for contributing to running the Turtlebot and the iRobot Create.
