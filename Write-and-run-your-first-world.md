@@ -25,14 +25,6 @@ or something in between.
 step. This number is also chosen by and defined in the world.
 * A world must provide a scalar reward value at each time step.
 
-Strictly speaking, BECCA allows for two classes of observations, sensors and
-primitives. The main difference between the two is that the agent has to build
-sensors into features before it can use them, whereas it can use primitives as features
-immediately. Typically, observations that are likely to need some refining
-before they become useful (such as sets of pixel values) are passed in as sensors,
-and observations that are more immediately useful (such as a contact detector) are
-passed in as primitives. Primitives must be equal to one, zero, or something in
-between. Sensors have no such restriction.
 
 ## How do I make a hello world?
 The quick and dirty way to get started making your own world is to copy an
@@ -47,9 +39,8 @@ make a hello world.
 self.timestep += 1
 print self.timestep, ’ hellos!’
 sensors = np.zeros((self.num_sensors, 1))
-primitives = np.zeros((self.num_primitives,1))
 reward = 0
-return sensors, primitives, reward
+return sensors, reward
 ```
 and save the changes.
 
@@ -66,10 +57,9 @@ are commented out.
 `hello.py` runs because it meets a few basic requirements. This section lists
 them and describes the mechanics of a BECCA world.
 
-Any world needs to have at least these three publicly accessible member variables,
+Any world needs to have at least these two publicly accessible member variables,
 
 * `num_sensors`
-* `num_primitives`
 * `num_actions`
 
 these three methods,
@@ -85,11 +75,6 @@ each of which are all described in more detail below.
 Specifies the number elements in the array of sensor information that is passed to
 the agent at each time step.
 
-### `num_primitives`
-
-Specifies the number elements in the array of feature primitives that is passed to
-the agent at each time step.
-
 ### `num_actions`
 
 Specifies the number elements in the array of actions that it expects to receive from
@@ -101,7 +86,7 @@ must remain constant within a single world.
 
 Advances the world by one time step. This is single most important method in
 a world. It defines how the world will respond to the agent. It accepts an array
-of actions and returns an array of sensors, an array of primitives, and a reward
+of actions and returns an array of sensors and a reward
 value. BECCA places no constraints on the complexity or the execution time of
 the `step()` method. It can incrementally advance a simulation, pass and receive
 network packets, or provide an interface to physical robot. The agent will wait
@@ -135,7 +120,7 @@ class World(BaseWorld):
 ```
 `hello.py` is actually a subclass of `base_world.py`, which defines a
 generic `is_alive()`. It also defines a generic `set_agent_parameters()`
-and `step()`, as well as default values for `num_sensors`, `num_primitives`,
+and `step()`, as well as default values for `num_sensors`
 and `num_actions`. When you subclass it to create a new world you, only need
 to override those methods and variables that you want to change.
 
@@ -168,7 +153,7 @@ own recommended `MAX_NUM_FEATURES` member variable, and if they
 do, the test method adopts it. agent_name is a text string used to identify
 a specific agent and is useful if you are planning to save the agent or
 restore it from a previously saved agent. Note that if you do this, the world
-used in both cases must have the same number of sensors, primitives, and
+used in both cases must have the same number of sensors and
 actions.
 ```
 def test(world, restore=False, agent_name="test", show=True):
@@ -176,7 +161,7 @@ def test(world, restore=False, agent_name="test", show=True):
         MAX_NUM_FEATURES = 100
     else:
         MAX_NUM_FEATURES = world.MAX_NUM_FEATURES
-    agent = Agent(world.num_sensors, world.num_primitives,
+    agent = Agent(world.num_sensors,
                   world.num_actions, MAX_NUM_FEATURES,
                   agent_name=agent_name)
 ```
@@ -199,8 +184,8 @@ is always zeros.
 the agent and vice versa.
 ```
     while(world.is_alive()):
-    sensors, primitives, reward = world.step(actions)
-    actions = agent.step(sensors, primitives, reward)
+    sensors, reward = world.step(actions)
+    actions = agent.step(sensors, reward)
 ```
 
 6. If the necessary methods exist, and if they dictate, display the feature set to
@@ -211,7 +196,6 @@ the user.
             world.vizualize_feature_set(
                     viz_utils.reduce_feature_set(
                     agent.perceiver,
-                    agent.num_primitives,
                     agent.num_actions))
             viz_utils.force_redraw()
         except AttributeError:
