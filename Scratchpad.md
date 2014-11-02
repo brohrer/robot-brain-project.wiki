@@ -43,6 +43,9 @@ forever puppy fetch: retrieve arbitrary object in physical world
  
 Does imagining reward bring reward?
 
+add reward trace in blocks where reward influences update rates
+* account for the fact that higher-level blocks don't update on every time step 
+
 re-evaluate role of temporal clustering in cogs
 
 Publish videos
