@@ -41,6 +41,8 @@ forever puppy fetch: retrieve arbitrary object in physical world
 
 **unprioritized pool of TODOs**
  
+Does imagining reward bring reward?
+
 re-evaluate role of temporal clustering in cogs
 
 Publish videos
