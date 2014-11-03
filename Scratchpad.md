@@ -46,6 +46,8 @@ Does imagining reward bring reward?
 add reward trace in blocks where reward influences update rates
 * account for the fact that higher-level blocks don't update on every time step 
 
+check whether numba can be used to speed up matrix computation
+
 re-evaluate role of temporal clustering in cogs
 
 Publish videos
