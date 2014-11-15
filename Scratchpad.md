@@ -50,11 +50,9 @@ check whether numba can be used to speed up matrix computation
 
 re-evaluate role of temporal clustering in cogs
 * do they need to have an explicit temporal component?
-* examples
-** moving visual fields (Is there a retinal sensor for motion?)
-** moving tones
+* examples include moving visual fields (Is there a retinal sensor for motion?) and moving tones
 * transitions (hippocampus? caudate nucleus?) predated the cortex and whatever it does
-** action sequences move from 'system 2' to 'system 1'. Is 'system 1' in the cortex?
+* action sequences move from 'system 2' to 'system 1'. Is 'system 1' in the cortex?
 * does the hub feed transitions to new cogs to form new bundles?
 * are transitions also represented in the cortex?
 
