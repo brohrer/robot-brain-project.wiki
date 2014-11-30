@@ -41,7 +41,7 @@ forever puppy fetch: retrieve arbitrary object in physical world
 
 **unprioritized pool of TODOs**
  
-Does imagining reward bring reward?
+Should actions be binary or real valued.
 
 add reward trace in blocks where reward influences update rates
 * account for the fact that higher-level blocks don't update on every time step 
