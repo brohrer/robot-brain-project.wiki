@@ -41,6 +41,8 @@ forever puppy fetch: retrieve arbitrary object in physical world
 
 **unprioritized pool of TODOs**
  
+Rename block to gearbox, tower to train
+
 Should actions be binary or real valued.
 
 add reward trace in blocks where reward influences update rates
