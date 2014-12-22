@@ -167,3 +167,4 @@ common toolbox where functionality can be shared. So far this is limited to imag
 processing functions, including center-difference filtering and visualizing features
 in image data.
 
+Now that you've done something new and exciting, [share your agent with other BECCA users](Share-your-agent-with-other-BECCA-users)
