@@ -4,7 +4,7 @@ release
 * run on benchmarks and check performance
 * check through code for accurate comments, stray debugs, formatting
 * read through wiki
-* read through users guide and update
+* read through _How It Works_ and update
 * build with div2ps and ps2pdf
 * publish to doc directory
 * run benchmark one more time
