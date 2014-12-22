@@ -1,5 +1,3 @@
-<a href="url"><img src="https://raw.github.com/brohrer/becca/master/doc/images/logo_plate.png" align="center" height="80" width="220" ></a>
-
 ## Where do I get the code?
 You can download BECCA releases from the GitHub repository at
 https://github.com/brohrer/becca.
