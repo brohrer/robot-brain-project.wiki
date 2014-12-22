@@ -27,10 +27,7 @@ of good ways:
 * Draw diagrams
 * Write a wiki page for your repo
 * Write a paragraph
-* Write a conference paper. I’ve had good luck with the Artificial General Intelligence (AGI) and Biologically Inspired
-Cognitive Architectures (BICA) conference series. Also the combined International Conference
-on Development and Learning/Epigenetic Robotics Conference (ICDL/EpiRob) is good and the
-brand new AAAI Spring Symposium on Integrating Artificial Intelligence looks to be fantastic.
+* Write a conference paper. I’ve had good luck with the Artificial General Intelligence (AGI) and Biologically Inspired Cognitive Architectures (BICA) conference series. Also the combined International Conference on Development and Learning/Epigenetic Robotics Conference (ICDL/EpiRob) is good and the AAAI Symposium on Integrating Artificial Intelligence looks to be fantastic.
 
 Then, whatever form your documentation takes, share it around. Right now,
 the best way to broadcast notifications to other BECCA users is to post in the
