@@ -9,7 +9,7 @@ shown in Figure 1. It is the canonical statement of the reinforcement learning
 problem: a reinforcement learning agent tries to choose actions so as to maximize
 the reward it receives.
 
-![agent-world coupling](https://raw.github.com/brohrer/becca/master/doc/images/agent_world.png)
+![agent-world coupling](https://raw.github.com/brohrer/becca/master/doc/images/agent_world.eps)
 
 Figure 1: The agent-world coupling in BECCA. The agent selects actions to
 execute on the world, which in turn provides observations and reward feedback.
