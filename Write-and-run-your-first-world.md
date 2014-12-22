@@ -35,7 +35,7 @@ make a hello world.
 1. Save `worlds/grid_1D.py` as `worlds/hello.py`
 
 2. Replace the body of `step()` with this:
-```
+```python
 self.timestep += 1
 print self.timestep, ’ hellos!’
 sensors = np.zeros((self.num_sensors, 1))
@@ -45,7 +45,7 @@ return sensors, reward
 and save the changes.
 
 3. Add the line
-```
+```python
 from worlds.hello import World
 ```
 to `tester.py`. Make sure all the other lines beginning with `from worlds`...
@@ -114,7 +114,7 @@ provides a mechanism for world-specific knob-twiddling.
 "Wait a second," you say. "My hello.py didn’t have an is_alive(), but
 you said it needed one. What’s up with that?"
 These two lines from the beginning of the module help to solve that mystery:
-```
+```python
 from .base_world import World as BaseWorld
 class World(BaseWorld):
 ```
@@ -137,7 +137,7 @@ does. This will help make clear a few of the finer points of running a world.
 
 1. Import the relevant modules. In particular import a World class from a
 module containing one.
-```
+```python
 import numpy as np
 from agent.agent import Agent
 from agent import viz_utils
@@ -155,7 +155,7 @@ a specific agent and is useful if you are planning to save the agent or
 restore it from a previously saved agent. Note that if you do this, the world
 used in both cases must have the same number of sensors and
 actions.
-```
+```python
 def test(world, restore=False, agent_name="test", show=True):
     if world.MAX_NUM_FEATURES is None:
         MAX_NUM_FEATURES = 100
@@ -167,7 +167,7 @@ def test(world, restore=False, agent_name="test", show=True):
 ```
 
 3. Restore the agent to a previously saved agent, if desired.
-```
+```python
     if restore:
         agent = agent.restore()
 ```
@@ -175,14 +175,14 @@ def test(world, restore=False, agent_name="test", show=True):
 4. Modify the agent’s parameters according to the requirements of this particular
 world. Initialize actions such that the first set of commands to the world
 is always zeros.
-```
+```python 
     world.set_agent_parameters(agent)
     actions = np.zeros((world.num_actions,1))
 ```
 
 5. Begin the execution loop. Couple the output of the world into the input of
 the agent and vice versa.
-```
+```python
     while(world.is_alive()):
     sensors, reward = world.step(actions)
     actions = agent.step(sensors, reward)
@@ -190,7 +190,7 @@ the agent and vice versa.
 
 6. If the necessary methods exist, and if they dictate, display the feature set to
 the user.
-```
+```python
     try:
         if world.is_time_to_display():
             world.vizualize_feature_set(
@@ -204,13 +204,13 @@ the user.
 
 7. After the world has completed its lifetime, give a final report of the agent’s
 performance and return the performance score.
-```
+```python
 return agent.report_performance(show)
 ```
 
 8. Define the profile method for profiling the code, when desired during
 debugging.
-```
+```python
 def profile():
     import cProfile
     import pstats
@@ -220,7 +220,7 @@ def profile():
 ```
 
 9. And finally, the global behavior of the module:
-```
+```python
 if __name__ == ’__main__’:
     profile_flag = False
     if profile_flag:
@@ -228,3 +228,5 @@ if __name__ == ’__main__’:
     else:
         test(World())
 ```
+
+Now it's time to [share your world with other BECCA users](Share-your-world-with-other-BECCA-users)
