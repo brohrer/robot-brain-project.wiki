@@ -35,21 +35,20 @@ make a hello world.
 1. Save `worlds/grid_1D.py` as `worlds/hello.py`
 
 2. Replace the body of `step()` with this:
-```python
-self.timestep += 1
-print self.timestep, ’ hellos!’
-sensors = np.zeros((self.num_sensors, 1))
-reward = 0
-return sensors, reward
-```
-and save the changes.
+    ```python 
+    self.timestep += 1
+    print self.timestep, ' hellos!'
+    sensors = np.zeros(self.num_sensors)
+    reward = 0.
+    return sensors, reward
+    ```
 
 3. Add the line
-```python
-from worlds.hello import World
-```
-to `tester.py`. Make sure all the other lines beginning with `from worlds`...
-are commented out.
+    ```python
+    from worlds.hello import World
+    ```
+    to `tester.py`. Make sure all the other lines beginning with `from worlds`...
+    are commented out.
 
 4. Run `tester.py`
 
@@ -62,11 +61,10 @@ Any world needs to have at least these two publicly accessible member variables,
 * `num_sensors`
 * `num_actions`
 
-these three methods,
+and these two methods,
 
 * `step()`
 * `is_alive()`
-* `set_agent_parameters()`
 
 each of which are all described in more detail below.
 
@@ -78,7 +76,7 @@ the agent at each time step.
 ### `num_actions`
 
 Specifies the number elements in the array of actions that it expects to receive from
-the agent at each time step. Together, these three variables define the interface
+the agent at each time step. Together, these two variables define the interface
 between the agent and the world. They may be different for each world, but they
 must remain constant within a single world.
 
@@ -99,19 +97,9 @@ Informs the executing loop when to stop. The top level execution loop (as implem
 in `benchmark.py` and `tester.py` continues to run BECCA through
 its agent-world-agent cycle until `is_alive()` returns False.
 
-### `set_agent_parameters()`
-
-Sets the the agent’s internal parameters to values specific to the world. BECCA
-has a quite a few constants that affect its operation. Most of these are set to values
-that seem to work for all worlds in the benchmark battery. But for development
-and troubleshooting, it has proven useful to be able to adjust some of BECCA’s
-parameters manually. It is my hope that, in time, a single set of parameters will
-prove generally useful across a broad set of tasks. In the meantime this method
-provides a mechanism for world-specific knob-twiddling.
-
 ## What is `base_world.py`?
 
-"Wait a second," you say. "My hello.py didn’t have an is_alive(), but
+"Wait a second," you say. "My hello.py didn’t have an `is_alive()`, but
 you said it needed one. What’s up with that?"
 These two lines from the beginning of the module help to solve that mystery:
 ```python
@@ -119,14 +107,13 @@ from .base_world import World as BaseWorld
 class World(BaseWorld):
 ```
 `hello.py` is actually a subclass of `base_world.py`, which defines a
-generic `is_alive()`. It also defines a generic `set_agent_parameters()`
-and `step()`, as well as default values for `num_sensors`
-and `num_actions`. When you subclass it to create a new world you, only need
+generic `is_alive()`. It also defines a generic `step()` and provides default values for `num_sensors`
+and `num_actions`. When you subclass it to create a new world, you only need
 to override those methods and variables that you want to change.
 
 If terms like class, subclass, inheritance, and override aren’t familiar to you in this context, I’d
-highly recommend doing some quick reading on object-oriented (OO) programming. The concepts
-aren’t that tricky, but they are extremely useful when discussing OO software, like BECCA.
+highly recommend doing some quick reading on object-oriented programming. The concepts
+aren’t that tricky, but they are extremely useful when discussing object-oriented software, like BECCA.
 
 ## How do I run my world?
 
@@ -137,96 +124,80 @@ does. This will help make clear a few of the finer points of running a world.
 
 1. Import the relevant modules. In particular import a World class from a
 module containing one.
-```python
-import numpy as np
-from agent.agent import Agent
-from agent import viz_utils
-from worlds.hello import World
-```
-
-2. Define the test method and initialize some objects. When initializing
-the agent, there are two optional variables, `MAX_NUM_FEATURES` and
-`agent_name`. `MAX_NUM_FEATURES` provides an upper limit on the
-number of features that the agent can create and can be set appropriately
-to prevent BECCA from using up all your RAM. Some worlds contain their
-own recommended `MAX_NUM_FEATURES` member variable, and if they
-do, the test method adopts it. agent_name is a text string used to identify
-a specific agent and is useful if you are planning to save the agent or
-restore it from a previously saved agent. Note that if you do this, the world
-used in both cases must have the same number of sensors and
-actions.
-```python
-def test(world, restore=False, agent_name="test", show=True):
-    if world.MAX_NUM_FEATURES is None:
-        MAX_NUM_FEATURES = 100
-    else:
-        MAX_NUM_FEATURES = world.MAX_NUM_FEATURES
-    agent = Agent(world.num_sensors,
-                  world.num_actions, MAX_NUM_FEATURES,
-                  agent_name=agent_name)
-```
-
-3. Restore the agent to a previously saved agent, if desired.
-```python
-    if restore:
-        agent = agent.restore()
-```
-
-4. Modify the agent’s parameters according to the requirements of this particular
-world. Initialize actions such that the first set of commands to the world
-is always zeros.
-```python 
-    world.set_agent_parameters(agent)
-    actions = np.zeros((world.num_actions,1))
-```
-
-5. Begin the execution loop. Couple the output of the world into the input of
-the agent and vice versa.
-```python
-    while(world.is_alive()):
-    sensors, reward = world.step(actions)
-    actions = agent.step(sensors, reward)
-```
-
-6. If the necessary methods exist, and if they dictate, display the feature set to
-the user.
-```python
-    try:
-        if world.is_time_to_display():
-            world.vizualize_feature_set(
-                    viz_utils.reduce_feature_set(
-                    agent.perceiver,
-                    agent.num_actions))
-            viz_utils.force_redraw()
-        except AttributeError:
-            pass
-```
-
-7. After the world has completed its lifetime, give a final report of the agent’s
-performance and return the performance score.
-```python
-return agent.report_performance(show)
-```
-
-8. Define the profile method for profiling the code, when desired during
-debugging.
-```python
-def profile():
+    ```python
     import cProfile
+    import numpy as np
     import pstats
-    cProfile.run(’test(World())’, ’tester_profile’)
-    p = pstats.Stats(’tester_profile’)
-    p.strip_dirs().sort_stats(’time’, ’cum’).print_stats(30)
-```
+    from worlds.hello import World
+    from core.agent import Agent 
+    ```
 
-9. And finally, the global behavior of the module:
-```python
-if __name__ == ’__main__’:
+2. Set some lifespan constants and determine whether you want to profile:
+    ```python
+    testing_lifespan = 1e8
+    profiling_lifespan = 1e2
+    # To profile BECCA's performance with world, set profile_flag to True.
     profile_flag = False
-    if profile_flag:
-        profile()
-    else:
-        test(World())
-```
+    ```
+
+3. Define the test method and initialize the agent. When initializing
+the agent, there is an optional variable, `show`. 
+`show` tells the agent whether to plot periodic updates of its reward history. 
+`agent_name` is a text string used to identify
+a specific agent and is useful for saving the agent or
+restoring it from a previously saved agent.
+    ```python
+    def test(world, restore=False, show=True):
+        agent_name = '_'.join((world.name, 'agent'))
+        agent = Agent(world.num_sensors, world.num_actions, 
+                      agent_name=agent_name, show=show)
+    ```
+
+4. Restore the agent to a previously saved agent, if desired.
+    ```python
+        if restore:
+            agent = agent.restore()
+    ```
+
+5. Initialize actions such that the first set of commands to the world
+is always zeros.
+    ```python
+        actions = np.zeros((world.num_actions,1))
+    ```
+
+6. Begin the execution loop. Couple the output of the world into the input of
+the agent and vice versa. Also, show what's going on in the world.
+    ```python
+        while(world.is_alive()):
+            sensors, reward = world.step(actions)
+            world.visualize(agent)
+            actions = agent.step(sensors, reward)
+    ```
+
+6. Return the performance score, when the agent's life is complete.
+    ```python
+        return agent.report_performance()
+    ```
+
+7. Define the profile method for profiling the code, when desired during
+debugging.
+    ```python
+    def profile():
+        print 'profiling BECCA\'s performance...'
+        cProfile.run('test(World(lifespan=profiling_lifespan), restore=True)', 
+                     'tester_profile')
+        p = pstats.Stats('tester_profile')
+        p.strip_dirs().sort_stats('time', 'cumulative').print_stats(30)
+    ```
+
+9. And finally, lay out the global behavior of the module:
+    ```python
+    if __name__ == ’__main__’:
+        profile_flag = False
+        if profile_flag:
+            profile()
+        else:
+            test(World())
+    ```
 
 Now it's time to [share your world with other BECCA users](Share-your-world-with-other-BECCA-users)
