@@ -35,4 +35,4 @@ behaves correctly, it maximizes its reward. This is BECCA’s one and only goal.
 Each world in the benchmark provides periodic updates and final reports of its
 progress.
 
-Nice job. Now for the fun part. [Write and run your first world](wiki/Write-and-run-your-first-world)
+Nice job. Now for the fun part. [Write and run your first world](Write-and-run-your-first-world)
