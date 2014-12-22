@@ -7,8 +7,7 @@ Or you can get the latest bleeding edge version from the GitHub repository at
 https://github.com/brohrer/becca.
 
 ## What tools do I need to run it?
-BECCA is intended to be runnable on any hardware platform. This version relies
-on and was developed on
+BECCA is intended to be runnable on any hardware platform. This version was developed on
 
 * Python 2.7
 * NumPy 1.6.11
@@ -28,7 +27,7 @@ other.
 
 The worlds in `benchmark.py` are designed to be simple tests of BECCA’s
 fundamental learning capabilities. BECCA is an agent, in the sense that it makes
-decisions in order to achieve a goal, but it was created to be used in many different
+decisions in order to achieve a goal, but it is designed to work in a wide variety of
 settings. The worlds tested in `benchmark.py` include one and two dimensional
 grid worlds and one and two dimensional visual worlds. The reward provided
 by each world gives motivation to BECCA to behave in certain ways. When it
