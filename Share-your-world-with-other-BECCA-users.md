@@ -7,15 +7,14 @@ The most convenient place to share BECCA content is GitHub. Open a GitHub
 account if you don’t have one already, create a repository, and populate it with
 your world’s code.
 
-The official BECCA core code base is hosted on GitHub in one of Matt Chapman’s
-repositories:
-https://github.com/matt2000/becca
+The BECCA code base that I work from is hosted on GitHub:
+https://github.com/brohrer/becca
 It contains a tagged version of this code, plus all the incremental commits
-that are working toward the next version. The core contains the full agent, plus
-a battery of worlds for benchmarking, and a couple of utility modules. The plan
-is to keep the BECCA core small and trim with only the necessaries for getting a
-new user up and running. Contributed code and modifications will be available separately. Contributed modules will be listed with brief descriptions here and on
-the www.openbecca.org site.
+that are working toward the next version. The core package contains the full agent, plus
+a battery of worlds for benchmarking, and a utility module. The plan
+is to keep the BECCA core small and trim with only the necessities for getting a
+new user up and running. Contributed code, modifications and extensions are available separately.
+Here's a [list](Extensions).
 
 ## How do I tell them about it?
 
