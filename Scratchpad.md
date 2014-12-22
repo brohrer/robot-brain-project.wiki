@@ -32,6 +32,8 @@ forever puppy fetch: retrieve arbitrary object in physical world
 
 **color palette**
 
+These are all defined in core.tools.py
+
 * copper shadow 25, 22, 20
 * copper highlight 253, 249, 240
 * light copper	242, 166, 108
@@ -41,8 +43,6 @@ forever puppy fetch: retrieve arbitrary object in physical world
 
 **unprioritized pool of TODOs**
  
-Rename block to gearbox, tower to train
-
 Should actions be binary or real valued.
 
 add reward trace in blocks where reward influences update rates
