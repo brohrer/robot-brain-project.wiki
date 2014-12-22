@@ -39,3 +39,5 @@ Google Group,
 https://groups.google.com/forum/?fromgroups#!forum/becca_users
 Sign up if you haven’t yet. Incidentally, subscribing to the group’s posts is
 also the best way to hear about others’ contributions to the body of BECCA code.
+
+If you're feeling adventurous, the next step in your BECCA education is to [modify your agent code](Modify-your-agent-code)
