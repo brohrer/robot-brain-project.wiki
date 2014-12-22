@@ -1,9 +1,5 @@
 ## Where do I get the code?
-You can download BECCA releases from
-www.openbecca.org
-or
-https://github.com/matt2000/becca.
-Or you can get the latest bleeding edge version from the GitHub repository at
+You can download BECCA releases from the GitHub repository at
 https://github.com/brohrer/becca.
 
 ## What tools do I need to run it?
