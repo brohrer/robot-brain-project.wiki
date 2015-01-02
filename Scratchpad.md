@@ -12,9 +12,9 @@ release
 * pull request to Matt
 
 advertise release:
-* google groups 
-* openbecca.org
+* Google groups 
 * Google +
+* Ello
 
 **long-term roadmap**
 	
