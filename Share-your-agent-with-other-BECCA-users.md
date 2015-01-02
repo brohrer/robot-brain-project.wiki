@@ -1,5 +1,5 @@
 So you’ve modified your agent, it’s really cool, and now you want to share it.
-Everything in the [wiki](Share-your-world-with-other-BECCA-users) about sharing your worlds applies to sharing agents too.
+Everything in the wiki about [sharing your worlds](Share-your-world-with-other-BECCA-users) applies to sharing agents too.
 Unlike other open source software projects, branching is not discouraged. The
 motivation behind BECCA is not to produce a slick tool that can be used as a
 black box. It is to make an architecture that gets used as often and as widely as
@@ -13,7 +13,7 @@ cappachino, and habanero. When you do, please pass them around so we can all
 get a taste.
 
 If you have modifications, edits, or additions that you think may improve the
-core BECCA code, send a GitHub pull request to Matt Chapman, the curator of
+core BECCA code, send a GitHub pull request to me or to Matt Chapman, the curator of
 the core repository. An informal discussion will ensue in the [BECCA_users group](https://groups.google.com/forum/?fromgroups#!forum/becca_users),
 and based on the outcome, your code will be incorporated into the core repository.
 
