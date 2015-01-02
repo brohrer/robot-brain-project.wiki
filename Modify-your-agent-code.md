@@ -22,9 +22,9 @@ I’d be really curious to hear your results.
 The worlds in `benchmark.py` are intended to be a testing battery that requires
 a broad learning capability to do well on. Admittedly, the battery members
 in this version of the benchmark are very basic. New worlds are added only when
-BECCA can perform well on all the old ones, each new world has brought to light
-more of BECCA’s bugs. This process is great for ironing out the kinks in BECCA,
-but a little slow. As BECCA matures, the worlds in the benchmarking battery will
+BECCA can perform well on all the old ones, and each new world has brought to light
+more of BECCA’s bugs. This process is great for ironing out BECCA's kinks. 
+As BECCA matures, the worlds in the benchmarking battery will
 also grow in number and sophistication. Since the benchmark is likely to change
 with each release of BECCA, the version number of each benchmark will be an
 important identifier.
@@ -41,8 +41,6 @@ state from the left gives the agent a reward of 100 and the far right state infl
 a punishment (negative reward of -100). Every step the agent takes also incurs a
 cost of 1. This world was designed to be simple, yet non-trivial, and has proven
 very useful in troubleshooting BECCA.
-
-Figure 2: The one-dimensional grid world.
 
 ### `grid_1D_ms.py`
 
@@ -76,7 +74,6 @@ world gives a punishment of -100. And, as with the one dimensional world, every
 step incurs a cost of 1. The agent’s position in the world is represented using an
 array of 25 primitives, one for each possible location.
 
-Figure 3: The two-dimensional grid world.
 
 ### `grid_2D_dc.py`
 
@@ -89,7 +86,9 @@ it a slightly more difficult world than `grid_2D.py`.
 ### `image_1D.py`
 
 The two major differences between the image worlds and the grid worlds are:
+
 1. In the image worlds position is continuous, rather than discrete.
+
 2. In the image worlds observations are arrays of sensors, rather than arrays of
 primitives.
 
@@ -112,8 +111,6 @@ It’s worth noting that a naive Q-learning approach to this problem would requi
 creating a 2103-element state table. The global information storage capacity
 is currently on the order of 2^70 bytes.
 
-Figure 4. The one-dimensional image world.
-
 ### `image_2D.py`
 
 This world is similar in many ways to the one dimensional version, just extended
@@ -124,13 +121,5 @@ into a 5 × 5 grid (resulting in a center-surround sensor array of 25 elements).
 second difference is that the agent receives a reward of 50 if its gaze is centered
 horizontally and an additional reward of 50 if its gaze is centered vertically.
 
-Figure 5. The two-dimensional image world.
-
-### `world_utils.py`
-
-There are some jobs that crop up repeatedly in multiple worlds. This module is a
-common toolbox where functionality can be shared. So far this is limited to image
-processing functions, including center-difference filtering and visualizing features
-in image data.
 
 Now that you've done something new and exciting, [share your agent with other BECCA users](Share-your-agent-with-other-BECCA-users)
