@@ -3,41 +3,7 @@ agent. Don’t be afraid to jump in and start rewiring it.
 
 ## How is the agent code structured?
 
-This section will give just an overview of the structure so that you have some idea
-about where to start making changes. The overall structure of BECCA is shown in
-Figure 1. A thorough description is included here.
-The agent’s functionality is contained in three main classes, corresponding to
-the blocks in Figure 1. The feature extractor is instantiated in the perceiver
-class, the reinforcement learner is instantiated in the actor class, and the agent
-class ties them together.
-
-Figure 1: A high-level block diagram of how BECCA is put together.
-
-### `agent`
-
-* Performs executive functions, such as saving and reporting.
-* Calls Perceiver.step() and Actor.step() at each time step.
-
-### `perceiver`
- 
-* Forms inputs into features.
-* Determines which features are active at each time step.
-* Feeds those features back as additional inputs.
-
-### `actor`
-
-* Contains and maintains a library of transitions, each consisting of four
-states: a context, a cause, an effect, and an effect_uncertainty.
-transitions are conceptual only, and are not actually member variables.
-States include the activity of primitives, features, and actions at a point in
-time are represented as a numpy array.
-* Based on the Agent’s current state and history, chooses an action likely to
-bring reward.
-
-### `tools`
-
-* Performs general math chores. May be used by multiple classes.
-* Visualizes the internal states of classes for the user.
+The bits and pieces of BECCA are pretty simple, although they can interact in subtle ways. The math involved is rarely more complex than arithmetic. A full description of the agent is given in the [How it Works](https://github.com/brohrer/becca/raw/master/doc/how_it_works.pdf) document. I recommend you at least skim it and look at the pictures to get an overview.
 
 ## Is my agent better than the core agent?
 
