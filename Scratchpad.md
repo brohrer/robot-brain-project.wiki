@@ -5,8 +5,6 @@ release
 * check through code for accurate comments, stray debugs, formatting
 * read through wiki
 * read through _How It Works_ and update
-* build with div2ps and ps2pdf
-* publish to doc directory
 * run benchmark one more time
 * commit
 * download and test
