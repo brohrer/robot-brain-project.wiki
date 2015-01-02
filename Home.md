@@ -16,6 +16,6 @@ Welcome to the BECCA wiki.
 
 ### Background
 
-* [How BECCA works](https://github.com/brohrer/becca/blob/master/doc/latex_files/how_it_works.pdf)
+* [How BECCA works](https://github.com/brohrer/becca/raw/master/doc/how_it_works.pdf)
 * [Biological inspiration](wiki/Biological-inspiration) 
 * [Development strategy and philosophy](wiki/Development-strategy-and-philosophy)
