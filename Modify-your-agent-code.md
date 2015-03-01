@@ -42,6 +42,13 @@ a punishment (negative reward of -100). Every step the agent takes also incurs a
 cost of 1. This world was designed to be simple, yet non-trivial, and has proven
 very useful in troubleshooting BECCA.
 
+### `grid_1D_delay.py`
+
+This world is identical to the `grid_1D.py`
+world, except that the earned reward is delayed by a small random number of time steps.
+Handling delayed reward appropriately is a challenge. This world tests an agent's 
+ability to do it. 
+
 ### `grid_1D_ms.py`
 
 The ms stands for 'multi-step'. This world is identical to the `grid_1D.py`
@@ -49,16 +56,14 @@ world, except that the agent may only step in increments of one in either direct
 Occasionally random perturbations place the agent in new positions and it
 must make its way back to its goal using multiple steps, rather than in a single
 step. This world requires multi-step planning and is a challenge for some learning
-agents. Right now BECCA can only make its way directly back to the goal when it
-is within a couple of steps. It is waiting on better multi-step planning to perform
-really well on this task.
+agents.
 
 ### `grid_1D_noise.py`
 
 The noise refers to the fact that the primitives reported by this world include
 a number of noise elements, whose values are randomly generated at each time
 step. It is similar to the `grid_1D.py` world, but has only three states. The
-second of these gives a reward of 100, and the other two a punishment of -100.
+second of these gives a reward of +1, and the other two a punishment of -1.
 Many reinforcement learning algorithms do not have a mechanism for handling
 noise or irrelevant data and this world poses a challenge to them.
 
