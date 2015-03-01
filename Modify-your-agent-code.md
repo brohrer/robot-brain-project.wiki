@@ -37,9 +37,9 @@ As the name implies, this is a one-dimensional grid world. There are nine discre
 states arrayed in a line, and the agent steps between them in increments of 1, 2,
 3, or 4 steps in either direction. Stepping right from the rightmost state lands the
 agent in the leftmost state and vice versa, making the world into a ring. The fourth
-state from the left gives the agent a reward of 100 and the far right state inflicts
-a punishment (negative reward of -100). Every step the agent takes also incurs a
-cost of 1. This world was designed to be simple, yet non-trivial, and has proven
+state from the left gives the agent a reward of +1 and the far right state inflicts
+a punishment (negative reward of -1). Every step the agent takes also incurs a
+cost of .01. This world was designed to be simple, yet non-trivial, and has proven
 very useful in troubleshooting BECCA.
 
 ### `grid_1D_delay.py`
@@ -74,9 +74,9 @@ and 5 columns. Each dimension wraps around, similar to the one dimensional
 version. This gives the world a toroidal topology and makes it impossible to fall
 off of it or run into any walls. The agent can make steps of 1 or 2 columns or rows
 in any of the four compass directions. A location in the lower right portion of the
-world gives a reward of 100, and a second location in the upper left portion of the
-world gives a punishment of -100. And, as with the one dimensional world, every
-step incurs a cost of 1. The agent’s position in the world is represented using an
+world gives a reward of +1, and a second location in the upper left portion of the
+world gives a punishment of -1. And, as with the one dimensional world, every
+step incurs a cost of .01. The agent’s position in the world is represented using an
 array of 25 primitives, one for each possible location.
 
 
@@ -106,14 +106,14 @@ width to both the right and left until it reaches the limits of the mural. All a
 are also subject to an additional 10% random noise. The agent’s field of view is
 half as wide as the mural. The reward region is 1/16 as wide as the mural and
 positioned at its center. When the center of the agent’s field of view falls within
-the reward region, the agent receives a reward of 100. Within its field of view, the
+the reward region, the agent receives a reward of +1. Within its field of view, the
 agent averages pixel values in a 10 × 10 grid to create a coarsely pixelated version
 of the mural. Each coarse pixel can be between 0 (all black) and 1 (all white).
 The pixel values are passed through a center-surround filter, which calculates the
 extent to which each pixel value is lighter than or darker than its neighbors. The
 center-surround values are passed to the agent in a 100 element sensor array.
 It’s worth noting that a naive Q-learning approach to this problem would require
-creating a 2103-element state table. The global information storage capacity
+creating a 2^103-element state table. The global information storage capacity
 is currently on the order of 2^70 bytes.
 
 ### `image_2D.py`
