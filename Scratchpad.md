@@ -28,7 +28,7 @@ give action and perception capabilities and enable human to reward, punish, and 
 forever puppy fetch: retrieve arbitrary object in physical world
 
 
-**color palette**
+**color palette R,G,B**
 
 These are all defined in core.tools.py
 
@@ -40,11 +40,16 @@ These are all defined in core.tools.py
 * green 20, 120, 150
 
 **unprioritized pool of TODOs**
- 
-Should actions be binary or real valued.
 
-add reward trace in blocks where reward influences update rates
-* account for the fact that higher-level blocks don't update on every time step 
+Clustering
+* Verify that feature creation is reasonable. Create an XOR task (pear/plum: large/small, green/purple)
+Model
+ 
+Actions
+* Should actions be binary or real valued?
+* Include more than one action output?
+* Should actions have magnitude < 1? maybe not from deliberation, only from reaction (predictive action based on past patterns) Have automatic (non-deliberate) actions of any sort?
+* What do abstract/higher level/longer term actions look like?
 
 check whether numba can be used to speed up matrix computation
 
@@ -58,23 +63,18 @@ re-evaluate role of temporal clustering in cogs
 
 Publish videos
 
-turn reactions back on
-	
 fractional transition membership in features?
 
-automatically create inhibitory (complement) cables in cogs?
+automatically create inhibitory (complementary) cables in cogs?
 
 make data structures dynamic--create capacity on the fly
 * number of cogs
 * numbers of cables and bundles?
 * number of sensors?
 
-include more than one action output?
-* should actions have magnitude < 1?
-* maybe not from deliberation, only from reaction (predictive action based on past patterns)
-
 adaptive sensor levels? double sided? Staring at the same thing makes you perceive nothing.
 * Ignore constant inputs. Create grid_1D world with always-on inputs
+* Or should this all be accounted for in senor design?
 
 add task with non-deterministic and/or intermittent reward: multi-armed bandit
 
