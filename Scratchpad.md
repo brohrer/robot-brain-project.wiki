@@ -43,13 +43,25 @@ These are all defined in core.tools.py
 
 Clustering
 * Verify that feature creation is reasonable. Create an XOR task (pear/plum: large/small, green/purple)
+
 Model
+* Predict next features? 
+* Set features as intermediate goals?
+* Assign internal reward to features?
  
 Actions
-* Should actions be binary or real valued?
+* Should actions be binary or real valued? How should output levels be calculated?
 * Include more than one action output?
 * Should actions have magnitude < 1? maybe not from deliberation, only from reaction (predictive action based on past patterns) Have automatic (non-deliberate) actions of any sort?
 * What do abstract/higher level/longer term actions look like?
+* How to build/represent/execute sequences of actions?
+* Treat actions as sensors also?
+* Treat feature goals as actions?
+
+Attention
+* Develop a task that relies on attention and long-term planning
+* Tune Spindle, Mainspring, and Arborkey
+* Remove Arborkey check on whether planned action results in higher expected reward than is currently being received. This assumes that reward is likely to persist from one time step to the next.
 
 check whether numba can be used to speed up matrix computation
 
