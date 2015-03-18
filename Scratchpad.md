@@ -40,10 +40,14 @@ These are all defined in core.tools.py
 
 **unprioritized pool of TODOs**
 
+Documentation
+* Beef up docstrings so that pydoc produces a useful description of the equations and logic
+
 Clustering
-* Verify that feature creation is reasonable. Create an XOR task (pear/plum: large/small, green/purple)
+* Extend clustering to MNIST and more challenging tasks
 
 Model
+* Explicitly create sequences of features and actions? (Cerebellar model?)
 * Predict next features? 
 * Set features as intermediate goals?
 * Assign internal reward to features?
@@ -64,29 +68,11 @@ Attention
 
 check whether numba can be used to speed up matrix computation
 
-re-evaluate role of temporal clustering in cogs
-* examples include moving visual fields (Is there a retinal sensor for motion?) and moving tones
-* transitions (hippocampus? caudate nucleus?) predated the cortex and whatever it does
-* action sequences move from 'system 2' to 'system 1'. Is 'system 1' in the cortex?
-* does the hub feed transitions to new cogs to form new bundles?
-* are transitions also represented in the cortex?
-
-Publish videos
-
 fractional transition membership in features?
-
-automatically create inhibitory (complementary) cables in cogs?
-
-make data structures dynamic--create capacity on the fly
-* number of cogs
-* numbers of cables and bundles?
-* number of sensors?
 
 adaptive sensor levels? double sided? Staring at the same thing makes you perceive nothing.
 * Ignore constant inputs. Create grid_1D world with always-on inputs
 * Or should this all be accounted for in senor design?
-
-add task with non-deterministic and/or intermittent reward: multi-armed bandit
 
 allow the step time to be driven in part by external events, rather than by a hard internal clock
 
