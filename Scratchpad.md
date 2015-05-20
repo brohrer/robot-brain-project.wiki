@@ -40,6 +40,8 @@ These are all defined in core.tools.py
 
 **unprioritized pool of TODOs**
 
+I don't think running activity in the hub is doing what it's supposed to. I think it's nearly 0 most of the time.
+
 Documentation
 * Beef up docstrings so that pydoc produces a useful description of the equations and logic
 
