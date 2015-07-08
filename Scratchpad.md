@@ -3,6 +3,7 @@
 release
 * run on benchmarks and check performance
 * check through code for accurate comments, stray debugs, formatting
+* beef up docstrings so that pydoc produces a useful description of the equations and logic
 * read through wiki
 * read through _How It Works_ and update
 * run benchmark one more time
@@ -16,16 +17,10 @@ advertise release:
 * Google + groups
 
 **long-term roadmap**
-	
-track changing natural object in video
-* size
-* in plane rotation
-* out of plane rotation
 
-give action and perception capabilities and enable human to reward, punish, and interact
+Make captivating demos that get the attention of roboticists, data scientists, and non-technical audiences. Remove all friction possible to implement and run these.
 
-forever puppy fetch: retrieve arbitrary object in physical world
-
+For now, focus on incrementally evolving the catch world. Improve, complexify, and beautify.
 
 **color palette R,G,B**
 
@@ -41,7 +36,6 @@ These are all defined in core.tools.py
 **unprioritized pool of TODOs**
 
 Documentation
-* Beef up docstrings so that pydoc produces a useful description of the equations and logic
 
 Model
 * Explicitly create sequences of features and actions? (Cerebellar model?)
