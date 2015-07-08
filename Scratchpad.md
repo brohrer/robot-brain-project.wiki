@@ -40,13 +40,8 @@ These are all defined in core.tools.py
 
 **unprioritized pool of TODOs**
 
-I don't think running activity in the hub is doing what it's supposed to. I think it's nearly 0 most of the time.
-
 Documentation
 * Beef up docstrings so that pydoc produces a useful description of the equations and logic
-
-Clustering
-* Extend clustering to MNIST and more challenging tasks
 
 Model
 * Explicitly create sequences of features and actions? (Cerebellar model?)
@@ -67,15 +62,3 @@ Attention
 * Develop a task that relies on attention and long-term planning
 * Tune Spindle, Mainspring, and Arborkey
 * Remove Arborkey check on whether planned action results in higher expected reward than is currently being received. This assumes that reward is likely to persist from one time step to the next.
-
-check whether numba can be used to speed up matrix computation
-
-fractional transition membership in features?
-
-adaptive sensor levels? double sided? Staring at the same thing makes you perceive nothing.
-* Ignore constant inputs. Create grid_1D world with always-on inputs
-* Or should this all be accounted for in senor design?
-
-allow the step time to be driven in part by external events, rather than by a hard internal clock
-
-actively prune features to replace less useful (or used) features with more useful ones.
