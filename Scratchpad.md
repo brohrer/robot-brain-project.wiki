@@ -6,6 +6,7 @@ release
 * beef up docstrings so that pydoc produces a useful description of the equations and logic
 * read through wiki
 * read through _How It Works_ and update
+* create videos walking through code and operation
 * run benchmark one more time
 * commit
 * download and test
