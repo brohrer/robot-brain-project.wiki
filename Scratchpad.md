@@ -19,6 +19,12 @@ advertise release:
 * LinkedIn
 * Twitter
 
+for next major release:
+* standalone video demo
+* doc for how to install and run
+* doc non-technical How it Works
+* doc technical How it Works
+
 **long-term roadmap**
 
 Make captivating demos that get the attention of roboticists, data scientists, and non-technical audiences. Remove all friction possible to implement and run these.
