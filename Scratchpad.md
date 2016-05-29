@@ -35,12 +35,12 @@ For now, focus on incrementally evolving the catch world. Improve, complexify, a
 
 These are all defined in core.tools.py
 
-* copper shadow 25, 22, 20
-* copper highlight 253, 249, 240
-* light copper	242, 166, 108
-* copper 175,102,53
-* dark copper 132,73,36
-* green 20, 120, 150
+* copper shadow 25, 22, 20 (#191614)
+* copper highlight 253, 249, 240 (#fdf9f0)
+* light copper	242, 166, 108 (#f2a66c)
+* copper 175,102,53 (#af6635)
+* dark copper 132,73,36 (#844924)
+* green 20, 120, 150 (#147896)
 
 **unprioritized pool of TODOs**
 
