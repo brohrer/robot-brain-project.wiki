@@ -1,1 +1,1 @@
-<a href="url"><img src="https://raw.githubusercontent.com/brohrer/becca/master/doc/figs/logo_plate.png" align="center" height="80" width="220" ></a>
+<a href="url"><img src="https://github.com/brohrer/becca-docs/raw/master/figs/logo_plate.png" align="center" height="80" width="240" ></a>
