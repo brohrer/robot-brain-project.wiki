@@ -13,7 +13,6 @@ Release
 * Commit.
 * Download and test.
 * Tag.
-* Pull request to Matt.
 * Release on pypi.
 
     python setup.py sdist upload -r pypi
