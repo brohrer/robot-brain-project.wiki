@@ -3,7 +3,7 @@ of sensor data in a complex environment has been solved by biology. The prioriti
 and searching of large amounts of tactile, auditory, and visual data are
 performed by humans and animals all the time. This has motivated the mining
 of neurological structures and psychological processes (to the extent that they are
-understood) for hints on how to address these problems. BECCA is not intended to
+understood) for hints on how to address these problems. Becca is not intended to
 be a model of how a biological brain operates, but it does rely heavily on plausibly
 brain-like processing to achieve its goals.
 
@@ -32,13 +32,13 @@ result from lateral inhibition.
 
 4. _Source blindness_ refers to the fact that whether a neural signal originates at
 a cone in the eye or a pain receptor in the toe, it has the same form by the
-time it reaches the brain: a pattern of spiking activity at a synapse. BECCA’s
+time it reaches the brain: a pattern of spiking activity at a synapse. Becca's
 sensor blindness was inspired by this. It has far-reaching implications. In
 other feature extraction methods, knowledge of the sensor type allows a certain
 amount of hand-crafting of first level features, such as oriented Gabor
-filters in the case of vision. By not making use of this information, BECCA
+filters in the case of vision. By not making use of this information, Becca
 is forced to derive even those first level features directly from data. However,
-by not relying on knowledge of the sensor, BECCA is not limited by
+by not relying on knowledge of the sensor, Becca is not limited by
 developers’ insights or the current state of neurophysiological knowledge.
 
 5. _Cerebro-cortical_ structure is surprisingly uniform. This has led some to
@@ -49,7 +49,7 @@ functions. One intriguing possibility is that the cortex serves to represent
 features, from the lowest level up to the most abstract, that humans use to
 process and respond to their worlds (leaving planning and reward assignment
 to subcortical structures, including the basal ganglia and amygdala).
-If this were shown to be the case, BECCA’s feature extractor would be one
+If this were shown to be the case, Becca's feature extractor would be one
 candidate for describing the operation of the cortex. It performs the same
 set of operations on all data, regardless of its source, and builds an arbitrarily
 rich hierarchy of features. This line of speculation prompted the feature
