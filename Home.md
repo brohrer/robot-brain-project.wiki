@@ -4,9 +4,9 @@ Welcome to the Becca wiki.
 
 * [Get and run Becca](wiki/Get-and-run-Becca)
 * [Write and run your first world](wiki/Write-and-run-your-first-world)
-* [Share your world with other BECCA users](wiki/Share-your-world-with-other-Becca-users)
+* [Share your world with other Becca users](wiki/Share-your-world-with-other-Becca-users)
 * [Modify your agent code](wiki/Modify-your-agent-code)
-* [Share your agent with other BECCA users](wiki/Share-your-agent-with-other-Becca-users)
+* [Share your agent with other Becca users](wiki/Share-your-agent-with-other-Becca-users)
 
 ### Community
 
