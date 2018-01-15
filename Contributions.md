@@ -7,6 +7,8 @@ reverse chronological order of their most recent citation.
 
 For time, consideration, and code given to the Becca project:
 
+__Seth Weidman__ (2018 / 01) For completing the first successful integration of Becca and OpenAI Gym. 
+
 __Matt Chapman__  (2012 / 04) For creating and releasing the openbecca.org website. 
 (2012 / 01) For insights regarding licensing and open source community building.
 
