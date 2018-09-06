@@ -26,3 +26,10 @@ pip install -e becca
 ```
 
 And you're good to go.
+
+###
+```python
+python3
+>>> import becca_test.test as test
+>>> test.suite()
+```
