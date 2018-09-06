@@ -1,7 +1,9 @@
 To get becca installed for development there are a few steps at the command line.
 
-`mkdir becca_project`
-`cd becca_project`
+```python
+mkdir becca_project
+cd becca_project
+```
 
 #### Clone the repositories
 
