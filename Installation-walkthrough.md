@@ -5,6 +5,16 @@ mkdir becca_project
 cd becca_project
 ```
 
+#### Meet dependencies
+
+If you don't already have them:
+
+```python
+pip install numpy
+pip install numba
+pip install matplotlib
+```
+
 #### Clone the repositories
 
 ```python
