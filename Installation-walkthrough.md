@@ -14,7 +14,7 @@ git clone https://github.com/brohrer/becca_toolbox.git
 git clone https://github.com/brohrer/becca_viz.git
 ```
 
-### Install them locally
+#### Install them locally
 
 Order matters here, since everything depends on `becca_toolbox` and `becca` depends on everything.
 
