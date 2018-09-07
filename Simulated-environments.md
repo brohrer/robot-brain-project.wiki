@@ -10,6 +10,7 @@ The most popular physics simulators behind simulated environments are
 * [**Gazebo**](http://gazebosim.org/). The physics simulator that supports [ROS](https://en.wikipedia.org/wiki/Robot_Operating_System).
 * [**Unity3D Physics**](https://unity3d.com/learn/tutorials/s/physics).
 * [**PhysX 3.38**](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/3.3.4/Index.html) from NVidia.
+* [**Havok**](https://www.havok.com/physics/) physics engine.
 
 Here is the list of simulated physical environments I've come across so far, with help from [the wider community](https://twitter.com/_brohrer_/status/1038004858694127616). They are all candidates for integration (see #34). With the exception of MuJoCo-based environments, they are all open source and free.
 * [**DeepMind Lab**](https://deepmind.com/blog/open-sourcing-deepmind-lab/). Built on Quake3 Arena.
@@ -20,6 +21,8 @@ Here is the list of simulated physical environments I've come across so far, wit
 * [**HoME3D**](https://home-platform.github.io/). Multimodal home environments. Powered by Bullet, Gym-compatible.
 * [**Gym-Gazebo**](https://github.com/erlerobot/gym-gazebo). A Gym interface for Gazebo-powered environments.
 * [**Gibson Environments**](https://github.com/StanfordVL/GibsonEnv), powered by Bullet, ROS-compatible.
+* [**TorchCraft**](https://github.com/TorchCraft/TorchCraft), a Torch interface to StarCraft.
+* [**PySC2**](https://github.com/deepmind/pysc2). An interface to StarCraft 2, from Blizzard and DeepMind.
  
 
 There are some environments that lack physics simulations, but are nonetheless interesting as targets for RL development.
