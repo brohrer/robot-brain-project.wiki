@@ -1,4 +1,4 @@
-Becca is intended as a general purpose reinforcement learning agent for robots, but working with physical robot hardware is prohibitively expensive and time-consuming for some. Simulations give us a more accessible path to experimentation.
+Becca is intended as a general purpose reinforcement learning agent for robots, but working with physical robot hardware is prohibitively expensive and time-consuming for some. Simulations give us a more accessible path to experimentation. (see #34)
 
 Here is the list of simulated physical environments I've come across so far, with help from [the wider community](https://twitter.com/_brohrer_/status/1038004858694127616). They are all candidates for integration 
 Some other collections of environments are
