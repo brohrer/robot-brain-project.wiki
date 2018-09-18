@@ -12,16 +12,17 @@ I’m posting this here as a reminder to myself.
 
 1. **Update setup.py** with the new version number in all becca repositories.
 
-1. Build distributions.
-Test on test Paipai until clean.
-Upload to Pipeye.
-Test on clean platform
+1. **Build pypi distributions**. [The full instructions](https://packaging.python.org/tutorials/packaging-projects/) are helpful here.
 
-1. **Test quick installation on a clean platform** by following the directions in [`becca/README.md`](https://github.com/brohrer/becca/blob/master/README.md).
+1. **Upload to `test.pypi.org`**.
 
-Update read me
-  Easy demo
-  Developers install
+1. **Test a clean `test.pypi` install**.
+
+1. **Upload to `pypi.org`**.
+
+1. **Test a clean `pypi` install** by following the directions in [`becca/README.md`](https://github.com/brohrer/becca/blob/master/README.md).
+
+1. **Publicize**.
 
 If there is a glitch at any point, fix it, then go back and start over at the top of the list.
 
