@@ -2,7 +2,10 @@ Welcome to the Becca wiki.
 
 ### Tutorials
 
-* How it Works. Writing this is on my To-Do list.
+* [Installation for development](wiki/Installation-walkthrough). 
+* [Getting started](wiki/Getting-started-with-becca), a hello-world example.
+* How it Works. (To-Do: #32).
+* The [release process](wiki/Release-process) for new versions.
 
 ### Background
 
