@@ -1,10 +1,8 @@
-The process for releasing a new version
-
+Here is a process that I have found that works well for releasing a new version of becca. 
 I’m posting this here as a reminder to myself. 
 
- Here is a process that I have found that works well for releasing a new version of Becca 
 
- Test locally.
+1. **Test locally**. Verify that performance is acceptable by running `test.py` from the `becca_test` package. 
 Commit and push.
 Test on a clean platform. W get, unzip,.
 Repeat until clean.
