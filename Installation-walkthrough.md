@@ -1,6 +1,6 @@
 To get becca installed for development there are a few steps at the command line.
 
-```python
+```bash
 mkdir becca_project
 cd becca_project
 ```
@@ -9,7 +9,7 @@ cd becca_project
 
 If you don't already have them:
 
-```python
+```bash
 pip3 install numpy
 pip3 install numba
 pip3 install matplotlib
@@ -17,7 +17,7 @@ pip3 install matplotlib
 
 #### Clone the repositories
 
-```python
+```bash
 git clone https://github.com/brohrer/becca.git
 git clone https://github.com/brohrer/becca_test.git
 git clone https://github.com/brohrer/becca_toolbox.git
@@ -26,13 +26,13 @@ git clone https://github.com/brohrer/becca_viz.git
 
 #### Install them locally
 
-Order matters here, since everything depends on `becca_toolbox` and `becca` depends on everything.
+Order matters here, since everything depends on `becca_toolbox` and `becca` depends on everything. The `--no-cache-dir` argument helps prevent confusion with any previous becca installations.
 
-```python
-pip3 install -e becca_toolbox --no-cache-dir
+```bash
+pip3 install -e becca --no-cache-dir
 pip3 install -e becca_viz --no-cache-dir
 pip3 install -e becca_test --no-cache-dir
-pip3 install -e becca --no-cache-dir
+pip3 install -e becca_toolbox --no-cache-dir
 ```
 
 And you're good to go.
@@ -48,7 +48,7 @@ python3
 
 If you ever need to do a clean uninstall, return to your `becca_project` directory, and run these.
 
-```python
+```bash
 pip3 uninstall -y becca_toolbox
 pip3 uninstall -y becca_viz
 pip3 uninstall -y becca_test
