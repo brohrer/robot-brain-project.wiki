@@ -10,9 +10,9 @@ cd becca_project
 If you don't already have them:
 
 ```python
-pip install numpy
-pip install numba
-pip install matplotlib
+pip3 install numpy
+pip3 install numba
+pip3 install matplotlib
 ```
 
 #### Clone the repositories
@@ -29,10 +29,10 @@ git clone https://github.com/brohrer/becca_viz.git
 Order matters here, since everything depends on `becca_toolbox` and `becca` depends on everything.
 
 ```python
-pip install -e becca_toolbox
-pip install -e becca_viz
-pip install -e becca_test
-pip install -e becca
+pip3 install -e becca_toolbox
+pip3 install -e becca_viz
+pip3 install -e becca_test
+pip3 install -e becca
 ```
 
 And you're good to go.
