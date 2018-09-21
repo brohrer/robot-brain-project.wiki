@@ -29,10 +29,10 @@ git clone https://github.com/brohrer/becca_viz.git
 Order matters here, since everything depends on `becca_toolbox` and `becca` depends on everything.
 
 ```python
-pip3 install -e becca_toolbox
-pip3 install -e becca_viz
-pip3 install -e becca_test
-pip3 install -e becca
+pip3 install -e becca_toolbox --no-cache-dir
+pip3 install -e becca_viz --no-cache-dir
+pip3 install -e becca_test --no-cache-dir
+pip3 install -e becca --no-cache-dir
 ```
 
 And you're good to go.
@@ -42,4 +42,20 @@ And you're good to go.
 python3
 >>> import becca_test.test as test
 >>> test.suite()
+```
+
+#### Uninstall
+
+If you ever need to do a clean uninstall, return to your `becca_project` directory, and run these.
+
+```python
+pip3 uninstall -y becca_toolbox
+pip3 uninstall -y becca_viz
+pip3 uninstall -y becca_test
+pip3 uninstall -y becca
+
+rm -rf becca
+rm -rf becca_test
+rm -rf becca_toolbox
+rm -rf becca_viz
 ```
